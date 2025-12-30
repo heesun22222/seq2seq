@@ -1,0 +1,12 @@
+{"time":"2025-12-18T19:50:48.202825877+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-18T19:50:48.604950908+09:00","level":"INFO","msg":"stream: created new stream","id":"mcppipvk"}
+{"time":"2025-12-18T19:50:48.604979669+09:00","level":"INFO","msg":"handler: started","stream_id":"mcppipvk"}
+{"time":"2025-12-18T19:50:48.605044032+09:00","level":"INFO","msg":"stream: started","id":"mcppipvk"}
+{"time":"2025-12-18T19:50:48.605081264+09:00","level":"INFO","msg":"sender: started","stream_id":"mcppipvk"}
+{"time":"2025-12-18T19:50:48.605082985+09:00","level":"INFO","msg":"writer: started","stream_id":"mcppipvk"}
+{"time":"2025-12-18T19:55:32.001142629+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-18T19:55:32.487325244+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-18T19:55:32.489565355+09:00","level":"INFO","msg":"stream: closing","id":"mcppipvk"}
+{"time":"2025-12-18T19:55:32.489583668+09:00","level":"INFO","msg":"handler: closed","stream_id":"mcppipvk"}
+{"time":"2025-12-18T19:55:32.489611483+09:00","level":"INFO","msg":"sender: closed","stream_id":"mcppipvk"}
+{"time":"2025-12-18T19:55:32.489616365+09:00","level":"INFO","msg":"stream: closed","id":"mcppipvk"}

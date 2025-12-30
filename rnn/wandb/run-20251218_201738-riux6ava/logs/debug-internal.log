@@ -1,0 +1,12 @@
+{"time":"2025-12-18T20:17:38.456307905+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-18T20:17:38.85953854+09:00","level":"INFO","msg":"stream: created new stream","id":"riux6ava"}
+{"time":"2025-12-18T20:17:38.859654003+09:00","level":"INFO","msg":"handler: started","stream_id":"riux6ava"}
+{"time":"2025-12-18T20:17:38.859841465+09:00","level":"INFO","msg":"stream: started","id":"riux6ava"}
+{"time":"2025-12-18T20:17:38.859881064+09:00","level":"INFO","msg":"writer: started","stream_id":"riux6ava"}
+{"time":"2025-12-18T20:17:38.859954104+09:00","level":"INFO","msg":"sender: started","stream_id":"riux6ava"}
+{"time":"2025-12-18T20:20:17.796909833+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-18T20:20:18.307282944+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-18T20:20:18.319527606+09:00","level":"INFO","msg":"stream: closing","id":"riux6ava"}
+{"time":"2025-12-18T20:20:18.319559951+09:00","level":"INFO","msg":"handler: closed","stream_id":"riux6ava"}
+{"time":"2025-12-18T20:20:18.31967655+09:00","level":"INFO","msg":"sender: closed","stream_id":"riux6ava"}
+{"time":"2025-12-18T20:20:18.319692537+09:00","level":"INFO","msg":"stream: closed","id":"riux6ava"}

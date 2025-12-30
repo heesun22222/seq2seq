@@ -1,0 +1,12 @@
+{"time":"2025-12-19T17:12:54.847426714+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-19T17:12:55.260447702+09:00","level":"INFO","msg":"stream: created new stream","id":"y4fagoud"}
+{"time":"2025-12-19T17:12:55.260532568+09:00","level":"INFO","msg":"handler: started","stream_id":"y4fagoud"}
+{"time":"2025-12-19T17:12:55.26065906+09:00","level":"INFO","msg":"stream: started","id":"y4fagoud"}
+{"time":"2025-12-19T17:12:55.260684154+09:00","level":"INFO","msg":"writer: started","stream_id":"y4fagoud"}
+{"time":"2025-12-19T17:12:55.260724646+09:00","level":"INFO","msg":"sender: started","stream_id":"y4fagoud"}
+{"time":"2025-12-19T17:15:21.16826746+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-19T17:15:21.663066078+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-19T17:15:21.674815868+09:00","level":"INFO","msg":"stream: closing","id":"y4fagoud"}
+{"time":"2025-12-19T17:15:21.674843595+09:00","level":"INFO","msg":"handler: closed","stream_id":"y4fagoud"}
+{"time":"2025-12-19T17:15:21.674963446+09:00","level":"INFO","msg":"sender: closed","stream_id":"y4fagoud"}
+{"time":"2025-12-19T17:15:21.674980268+09:00","level":"INFO","msg":"stream: closed","id":"y4fagoud"}

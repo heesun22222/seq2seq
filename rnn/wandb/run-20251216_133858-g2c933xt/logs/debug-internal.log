@@ -1,0 +1,15 @@
+{"time":"2025-12-16T13:38:58.34645154+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-16T13:38:58.795898357+09:00","level":"INFO","msg":"stream: created new stream","id":"g2c933xt"}
+{"time":"2025-12-16T13:38:58.796067181+09:00","level":"INFO","msg":"handler: started","stream_id":"g2c933xt"}
+{"time":"2025-12-16T13:38:58.796188797+09:00","level":"INFO","msg":"stream: started","id":"g2c933xt"}
+{"time":"2025-12-16T13:38:58.79630326+09:00","level":"INFO","msg":"writer: started","stream_id":"g2c933xt"}
+{"time":"2025-12-16T13:38:58.796364384+09:00","level":"INFO","msg":"sender: started","stream_id":"g2c933xt"}
+{"time":"2025-12-16T13:38:59.006167407+09:00","level":"ERROR","msg":"HTTP error","status":403,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2025-12-16T13:38:59.006345647+09:00","level":"ERROR","msg":"runupserter: failed to init run","error":"returned error 403: {\"data\":{\"upsertBucket\":null},\"errors\":[{\"message\":\"permission denied\",\"path\":[\"upsertBucket\"],\"extensions\":{\"code\":\"PERMISSION_ERROR\"}}]}"}
+{"time":"2025-12-16T13:38:59.015770238+09:00","level":"INFO","msg":"stream: closing","id":"g2c933xt"}
+{"time":"2025-12-16T13:38:59.01604778+09:00","level":"ERROR","msg":"sender: uploadConfigFile: runupserter: run not yet initialized"}
+{"time":"2025-12-16T13:38:59.066334731+09:00","level":"ERROR","msg":"runfiles: runupserter: run not yet initialized"}
+{"time":"2025-12-16T13:38:59.067033731+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-16T13:38:59.067063173+09:00","level":"INFO","msg":"handler: closed","stream_id":"g2c933xt"}
+{"time":"2025-12-16T13:38:59.067104921+09:00","level":"INFO","msg":"sender: closed","stream_id":"g2c933xt"}
+{"time":"2025-12-16T13:38:59.067112485+09:00","level":"INFO","msg":"stream: closed","id":"g2c933xt"}

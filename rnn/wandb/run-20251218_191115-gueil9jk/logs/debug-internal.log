@@ -1,0 +1,12 @@
+{"time":"2025-12-18T19:11:15.863712429+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-18T19:11:16.275510291+09:00","level":"INFO","msg":"stream: created new stream","id":"gueil9jk"}
+{"time":"2025-12-18T19:11:16.275557522+09:00","level":"INFO","msg":"handler: started","stream_id":"gueil9jk"}
+{"time":"2025-12-18T19:11:16.275633267+09:00","level":"INFO","msg":"stream: started","id":"gueil9jk"}
+{"time":"2025-12-18T19:11:16.275640828+09:00","level":"INFO","msg":"sender: started","stream_id":"gueil9jk"}
+{"time":"2025-12-18T19:11:16.275642311+09:00","level":"INFO","msg":"writer: started","stream_id":"gueil9jk"}
+{"time":"2025-12-18T19:15:07.48912183+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-18T19:15:07.969896278+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-18T19:15:07.973141463+09:00","level":"INFO","msg":"stream: closing","id":"gueil9jk"}
+{"time":"2025-12-18T19:15:07.973149064+09:00","level":"INFO","msg":"handler: closed","stream_id":"gueil9jk"}
+{"time":"2025-12-18T19:15:07.973180265+09:00","level":"INFO","msg":"sender: closed","stream_id":"gueil9jk"}
+{"time":"2025-12-18T19:15:07.973183347+09:00","level":"INFO","msg":"stream: closed","id":"gueil9jk"}

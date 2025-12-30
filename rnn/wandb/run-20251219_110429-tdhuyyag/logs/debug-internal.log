@@ -1,0 +1,12 @@
+{"time":"2025-12-19T11:04:29.08549928+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-19T11:04:29.414120571+09:00","level":"INFO","msg":"stream: created new stream","id":"tdhuyyag"}
+{"time":"2025-12-19T11:04:29.414242556+09:00","level":"INFO","msg":"handler: started","stream_id":"tdhuyyag"}
+{"time":"2025-12-19T11:04:29.414385217+09:00","level":"INFO","msg":"stream: started","id":"tdhuyyag"}
+{"time":"2025-12-19T11:04:29.414476839+09:00","level":"INFO","msg":"writer: started","stream_id":"tdhuyyag"}
+{"time":"2025-12-19T11:04:29.414499709+09:00","level":"INFO","msg":"sender: started","stream_id":"tdhuyyag"}
+{"time":"2025-12-19T11:06:25.948295072+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-19T11:06:26.454068393+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-19T11:06:26.466719626+09:00","level":"INFO","msg":"stream: closing","id":"tdhuyyag"}
+{"time":"2025-12-19T11:06:26.466745739+09:00","level":"INFO","msg":"handler: closed","stream_id":"tdhuyyag"}
+{"time":"2025-12-19T11:06:26.46684512+09:00","level":"INFO","msg":"sender: closed","stream_id":"tdhuyyag"}
+{"time":"2025-12-19T11:06:26.466880843+09:00","level":"INFO","msg":"stream: closed","id":"tdhuyyag"}

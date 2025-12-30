@@ -1,0 +1,12 @@
+{"time":"2025-12-18T16:14:11.148070452+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-18T16:14:11.554880609+09:00","level":"INFO","msg":"stream: created new stream","id":"hdi24xjp"}
+{"time":"2025-12-18T16:14:11.554946338+09:00","level":"INFO","msg":"handler: started","stream_id":"hdi24xjp"}
+{"time":"2025-12-18T16:14:11.555083283+09:00","level":"INFO","msg":"stream: started","id":"hdi24xjp"}
+{"time":"2025-12-18T16:14:11.555091194+09:00","level":"INFO","msg":"writer: started","stream_id":"hdi24xjp"}
+{"time":"2025-12-18T16:14:11.555106447+09:00","level":"INFO","msg":"sender: started","stream_id":"hdi24xjp"}
+{"time":"2025-12-18T16:23:20.635818242+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-18T16:23:21.138647895+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-18T16:23:21.142074628+09:00","level":"INFO","msg":"stream: closing","id":"hdi24xjp"}
+{"time":"2025-12-18T16:23:21.142086094+09:00","level":"INFO","msg":"handler: closed","stream_id":"hdi24xjp"}
+{"time":"2025-12-18T16:23:21.142127565+09:00","level":"INFO","msg":"sender: closed","stream_id":"hdi24xjp"}
+{"time":"2025-12-18T16:23:21.142144288+09:00","level":"INFO","msg":"stream: closed","id":"hdi24xjp"}

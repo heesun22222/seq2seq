@@ -1,0 +1,12 @@
+{"time":"2025-12-18T15:37:13.088899044+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-18T15:37:13.404818457+09:00","level":"INFO","msg":"stream: created new stream","id":"dboe7vwr"}
+{"time":"2025-12-18T15:37:13.404858099+09:00","level":"INFO","msg":"handler: started","stream_id":"dboe7vwr"}
+{"time":"2025-12-18T15:37:13.40497671+09:00","level":"INFO","msg":"stream: started","id":"dboe7vwr"}
+{"time":"2025-12-18T15:37:13.404973486+09:00","level":"INFO","msg":"writer: started","stream_id":"dboe7vwr"}
+{"time":"2025-12-18T15:37:13.404990766+09:00","level":"INFO","msg":"sender: started","stream_id":"dboe7vwr"}
+{"time":"2025-12-18T15:41:02.082024018+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-18T15:41:02.590111457+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-18T15:41:02.593294402+09:00","level":"INFO","msg":"stream: closing","id":"dboe7vwr"}
+{"time":"2025-12-18T15:41:02.593303469+09:00","level":"INFO","msg":"handler: closed","stream_id":"dboe7vwr"}
+{"time":"2025-12-18T15:41:02.593340352+09:00","level":"INFO","msg":"sender: closed","stream_id":"dboe7vwr"}
+{"time":"2025-12-18T15:41:02.593345785+09:00","level":"INFO","msg":"stream: closed","id":"dboe7vwr"}

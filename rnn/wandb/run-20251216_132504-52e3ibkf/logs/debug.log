@@ -1,0 +1,15 @@
+2025-12-16 13:25:04,105 INFO    MainThread:2102911 [wandb_setup.py:_flush():80] Current SDK version is 0.23.1
+2025-12-16 13:25:04,106 INFO    MainThread:2102911 [wandb_setup.py:_flush():80] Configure stats pid to 2102911
+2025-12-16 13:25:04,106 INFO    MainThread:2102911 [wandb_setup.py:_flush():80] Loading settings from /home/heesun/.config/wandb/settings
+2025-12-16 13:25:04,106 INFO    MainThread:2102911 [wandb_setup.py:_flush():80] Loading settings from /home/heesun/rnn/wandb/settings
+2025-12-16 13:25:04,106 INFO    MainThread:2102911 [wandb_setup.py:_flush():80] Loading settings from environment variables
+2025-12-16 13:25:04,106 INFO    MainThread:2102911 [wandb_init.py:setup_run_log_directory():714] Logging user logs to /home/heesun/rnn/wandb/run-20251216_132504-52e3ibkf/logs/debug.log
+2025-12-16 13:25:04,106 INFO    MainThread:2102911 [wandb_init.py:setup_run_log_directory():715] Logging internal logs to /home/heesun/rnn/wandb/run-20251216_132504-52e3ibkf/logs/debug-internal.log
+2025-12-16 13:25:04,106 INFO    MainThread:2102911 [wandb_init.py:init():841] calling init triggers
+2025-12-16 13:25:04,107 INFO    MainThread:2102911 [wandb_init.py:init():846] wandb.init called with sweep_config: {}
+config: {'batch_size': 5, 'learning_rate': 0.001, 'epochs': 2, 'vocab_size': 8014, 'device': 'cuda', '_wandb': {}}
+2025-12-16 13:25:04,107 INFO    MainThread:2102911 [wandb_init.py:init():889] starting backend
+2025-12-16 13:25:04,319 INFO    MainThread:2102911 [wandb_init.py:init():892] sending inform_init request
+2025-12-16 13:25:04,328 INFO    MainThread:2102911 [wandb_init.py:init():900] backend started and connected
+2025-12-16 13:25:04,339 INFO    MainThread:2102911 [wandb_init.py:init():970] updated telemetry
+2025-12-16 13:25:04,340 INFO    MainThread:2102911 [wandb_init.py:init():994] communicating run to backend with 90.0 second timeout

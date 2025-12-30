@@ -1,0 +1,12 @@
+{"time":"2025-12-18T19:34:51.226186938+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-18T19:34:51.634019821+09:00","level":"INFO","msg":"stream: created new stream","id":"yptlmkmx"}
+{"time":"2025-12-18T19:34:51.634062991+09:00","level":"INFO","msg":"handler: started","stream_id":"yptlmkmx"}
+{"time":"2025-12-18T19:34:51.634135098+09:00","level":"INFO","msg":"stream: started","id":"yptlmkmx"}
+{"time":"2025-12-18T19:34:51.634143023+09:00","level":"INFO","msg":"writer: started","stream_id":"yptlmkmx"}
+{"time":"2025-12-18T19:34:51.634152212+09:00","level":"INFO","msg":"sender: started","stream_id":"yptlmkmx"}
+{"time":"2025-12-18T19:38:35.536277391+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-18T19:38:36.004122523+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-18T19:38:36.007524325+09:00","level":"INFO","msg":"stream: closing","id":"yptlmkmx"}
+{"time":"2025-12-18T19:38:36.007537236+09:00","level":"INFO","msg":"handler: closed","stream_id":"yptlmkmx"}
+{"time":"2025-12-18T19:38:36.007599929+09:00","level":"INFO","msg":"sender: closed","stream_id":"yptlmkmx"}
+{"time":"2025-12-18T19:38:36.007617795+09:00","level":"INFO","msg":"stream: closed","id":"yptlmkmx"}

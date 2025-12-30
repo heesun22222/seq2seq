@@ -1,0 +1,12 @@
+{"time":"2025-12-18T12:36:36.15493226+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-18T12:36:36.602302643+09:00","level":"INFO","msg":"stream: created new stream","id":"laz10idm"}
+{"time":"2025-12-18T12:36:36.602421428+09:00","level":"INFO","msg":"handler: started","stream_id":"laz10idm"}
+{"time":"2025-12-18T12:36:36.602596606+09:00","level":"INFO","msg":"stream: started","id":"laz10idm"}
+{"time":"2025-12-18T12:36:36.602698089+09:00","level":"INFO","msg":"writer: started","stream_id":"laz10idm"}
+{"time":"2025-12-18T12:36:36.602715523+09:00","level":"INFO","msg":"sender: started","stream_id":"laz10idm"}
+{"time":"2025-12-18T12:38:42.184576938+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-18T12:38:42.807024649+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-18T12:38:42.817816612+09:00","level":"INFO","msg":"stream: closing","id":"laz10idm"}
+{"time":"2025-12-18T12:38:42.817848175+09:00","level":"INFO","msg":"handler: closed","stream_id":"laz10idm"}
+{"time":"2025-12-18T12:38:42.81798348+09:00","level":"INFO","msg":"sender: closed","stream_id":"laz10idm"}
+{"time":"2025-12-18T12:38:42.818002592+09:00","level":"INFO","msg":"stream: closed","id":"laz10idm"}

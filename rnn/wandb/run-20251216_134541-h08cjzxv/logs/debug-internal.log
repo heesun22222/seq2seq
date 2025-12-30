@@ -1,0 +1,15 @@
+{"time":"2025-12-16T13:45:41.83137801+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-16T13:45:42.252734518+09:00","level":"INFO","msg":"stream: created new stream","id":"h08cjzxv"}
+{"time":"2025-12-16T13:45:42.252943211+09:00","level":"INFO","msg":"handler: started","stream_id":"h08cjzxv"}
+{"time":"2025-12-16T13:45:42.25307011+09:00","level":"INFO","msg":"stream: started","id":"h08cjzxv"}
+{"time":"2025-12-16T13:45:42.25319522+09:00","level":"INFO","msg":"writer: started","stream_id":"h08cjzxv"}
+{"time":"2025-12-16T13:45:42.253206836+09:00","level":"INFO","msg":"sender: started","stream_id":"h08cjzxv"}
+{"time":"2025-12-16T13:45:42.46194146+09:00","level":"ERROR","msg":"HTTP error","status":401,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2025-12-16T13:45:42.462119335+09:00","level":"ERROR","msg":"runupserter: failed to init run","error":"returned error 401: {\"data\":{\"upsertBucket\":null},\"errors\":[{\"message\":\"user is not logged in\",\"path\":[\"upsertBucket\"],\"extensions\":{\"code\":\"PERMISSION_ERROR\"}}]}"}
+{"time":"2025-12-16T13:45:42.471168946+09:00","level":"INFO","msg":"stream: closing","id":"h08cjzxv"}
+{"time":"2025-12-16T13:45:42.471321175+09:00","level":"ERROR","msg":"sender: uploadConfigFile: runupserter: run not yet initialized"}
+{"time":"2025-12-16T13:45:42.521757219+09:00","level":"ERROR","msg":"runfiles: runupserter: run not yet initialized"}
+{"time":"2025-12-16T13:45:42.522774458+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-16T13:45:42.522823736+09:00","level":"INFO","msg":"handler: closed","stream_id":"h08cjzxv"}
+{"time":"2025-12-16T13:45:42.52289927+09:00","level":"INFO","msg":"sender: closed","stream_id":"h08cjzxv"}
+{"time":"2025-12-16T13:45:42.52291347+09:00","level":"INFO","msg":"stream: closed","id":"h08cjzxv"}

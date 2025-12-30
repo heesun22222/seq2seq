@@ -1,0 +1,12 @@
+{"time":"2025-12-19T14:54:38.688423337+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-19T14:54:39.109361133+09:00","level":"INFO","msg":"stream: created new stream","id":"wymvaui1"}
+{"time":"2025-12-19T14:54:39.109469238+09:00","level":"INFO","msg":"handler: started","stream_id":"wymvaui1"}
+{"time":"2025-12-19T14:54:39.109599635+09:00","level":"INFO","msg":"stream: started","id":"wymvaui1"}
+{"time":"2025-12-19T14:54:39.109698498+09:00","level":"INFO","msg":"writer: started","stream_id":"wymvaui1"}
+{"time":"2025-12-19T14:54:39.109749782+09:00","level":"INFO","msg":"sender: started","stream_id":"wymvaui1"}
+{"time":"2025-12-19T14:57:07.275964267+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-19T14:57:07.779560734+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-19T14:57:07.790426263+09:00","level":"INFO","msg":"stream: closing","id":"wymvaui1"}
+{"time":"2025-12-19T14:57:07.790454817+09:00","level":"INFO","msg":"handler: closed","stream_id":"wymvaui1"}
+{"time":"2025-12-19T14:57:07.790538182+09:00","level":"INFO","msg":"sender: closed","stream_id":"wymvaui1"}
+{"time":"2025-12-19T14:57:07.790554341+09:00","level":"INFO","msg":"stream: closed","id":"wymvaui1"}

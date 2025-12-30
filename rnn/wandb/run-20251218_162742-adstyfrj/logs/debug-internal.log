@@ -1,0 +1,12 @@
+{"time":"2025-12-18T16:27:43.011794798+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-18T16:27:43.43547066+09:00","level":"INFO","msg":"stream: created new stream","id":"adstyfrj"}
+{"time":"2025-12-18T16:27:43.435524744+09:00","level":"INFO","msg":"handler: started","stream_id":"adstyfrj"}
+{"time":"2025-12-18T16:27:43.435644152+09:00","level":"INFO","msg":"stream: started","id":"adstyfrj"}
+{"time":"2025-12-18T16:27:43.435656366+09:00","level":"INFO","msg":"sender: started","stream_id":"adstyfrj"}
+{"time":"2025-12-18T16:27:43.435660925+09:00","level":"INFO","msg":"writer: started","stream_id":"adstyfrj"}
+{"time":"2025-12-18T16:42:47.133099124+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-18T16:42:47.591553316+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-18T16:42:47.594372634+09:00","level":"INFO","msg":"stream: closing","id":"adstyfrj"}
+{"time":"2025-12-18T16:42:47.594380512+09:00","level":"INFO","msg":"handler: closed","stream_id":"adstyfrj"}
+{"time":"2025-12-18T16:42:47.594417751+09:00","level":"INFO","msg":"sender: closed","stream_id":"adstyfrj"}
+{"time":"2025-12-18T16:42:47.594422215+09:00","level":"INFO","msg":"stream: closed","id":"adstyfrj"}

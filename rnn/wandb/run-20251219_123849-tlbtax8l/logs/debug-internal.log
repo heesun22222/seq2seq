@@ -1,0 +1,12 @@
+{"time":"2025-12-19T12:38:49.113757729+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-19T12:38:49.538001788+09:00","level":"INFO","msg":"stream: created new stream","id":"tlbtax8l"}
+{"time":"2025-12-19T12:38:49.538117478+09:00","level":"INFO","msg":"handler: started","stream_id":"tlbtax8l"}
+{"time":"2025-12-19T12:38:49.538264061+09:00","level":"INFO","msg":"stream: started","id":"tlbtax8l"}
+{"time":"2025-12-19T12:38:49.5382955+09:00","level":"INFO","msg":"writer: started","stream_id":"tlbtax8l"}
+{"time":"2025-12-19T12:38:49.538308338+09:00","level":"INFO","msg":"sender: started","stream_id":"tlbtax8l"}
+{"time":"2025-12-19T12:40:53.626623033+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-19T12:40:54.09606803+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-19T12:40:54.107437043+09:00","level":"INFO","msg":"stream: closing","id":"tlbtax8l"}
+{"time":"2025-12-19T12:40:54.10746888+09:00","level":"INFO","msg":"handler: closed","stream_id":"tlbtax8l"}
+{"time":"2025-12-19T12:40:54.107589983+09:00","level":"INFO","msg":"sender: closed","stream_id":"tlbtax8l"}
+{"time":"2025-12-19T12:40:54.107611244+09:00","level":"INFO","msg":"stream: closed","id":"tlbtax8l"}

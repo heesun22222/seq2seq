@@ -1,0 +1,12 @@
+{"time":"2025-12-18T14:53:01.91410321+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-18T14:53:02.339999172+09:00","level":"INFO","msg":"stream: created new stream","id":"pvbexfik"}
+{"time":"2025-12-18T14:53:02.340120459+09:00","level":"INFO","msg":"handler: started","stream_id":"pvbexfik"}
+{"time":"2025-12-18T14:53:02.34029359+09:00","level":"INFO","msg":"stream: started","id":"pvbexfik"}
+{"time":"2025-12-18T14:53:02.340380464+09:00","level":"INFO","msg":"writer: started","stream_id":"pvbexfik"}
+{"time":"2025-12-18T14:53:02.340405254+09:00","level":"INFO","msg":"sender: started","stream_id":"pvbexfik"}
+{"time":"2025-12-18T14:55:33.831622088+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-18T14:55:34.454791709+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-18T14:55:34.461361824+09:00","level":"INFO","msg":"stream: closing","id":"pvbexfik"}
+{"time":"2025-12-18T14:55:34.461369017+09:00","level":"INFO","msg":"handler: closed","stream_id":"pvbexfik"}
+{"time":"2025-12-18T14:55:34.461400173+09:00","level":"INFO","msg":"sender: closed","stream_id":"pvbexfik"}
+{"time":"2025-12-18T14:55:34.461409298+09:00","level":"INFO","msg":"stream: closed","id":"pvbexfik"}

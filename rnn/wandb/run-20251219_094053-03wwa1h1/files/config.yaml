@@ -1,0 +1,70 @@
+_wandb:
+    value:
+        cli_version: 0.23.1
+        e:
+            yibboophxdbeaauno5nfswmbi8kahp9j:
+                codePath: rnn/gridsearch.py
+                codePathLocal: gridsearch.py
+                cpu_count: 8
+                cpu_count_logical: 16
+                cudaVersion: "12.4"
+                disk:
+                    /:
+                        total: "982820896768"
+                        used: "762611691520"
+                email: sarah200221@gmail.com
+                executable: /home/heesun/anaconda3/envs/heesun/bin/python
+                gpu: NVIDIA GeForce RTX 3090
+                gpu_count: 2
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 10496
+                      memoryTotal: "25769803776"
+                      name: NVIDIA GeForce RTX 3090
+                      uuid: GPU-cc2e5807-c2a5-4950-70ed-f38969a2ee50
+                    - architecture: Ampere
+                      cudaCores: 10496
+                      memoryTotal: "25769803776"
+                      name: NVIDIA GeForce RTX 3090
+                      uuid: GPU-f5a9bb44-32fd-5a9b-41c8-e0596b506420
+                host: dslab
+                memory:
+                    total: "134915760128"
+                os: Linux-5.15.0-107-generic-x86_64-with-glibc2.31
+                program: /home/heesun/rnn/gridsearch.py
+                python: CPython 3.10.19
+                root: /home/heesun/rnn
+                startedAt: "2025-12-19T00:40:53.630274Z"
+                writerId: yibboophxdbeaauno5nfswmbi8kahp9j
+        m: []
+        python_version: 3.10.19
+        t:
+            "1":
+                - 1
+                - 33
+                - 40
+            "2":
+                - 1
+                - 33
+                - 40
+            "3":
+                - 1
+                - 2
+                - 13
+                - 16
+            "4": 3.10.19
+            "5": 0.23.1
+            "10":
+                - 20
+            "12": 0.23.1
+            "13": linux-x86_64
+batch_size:
+    value: 512
+dropout:
+    value: 0.3
+emb_dim:
+    value: 768
+hid_dim:
+    value: 768
+lr:
+    value: 0.001

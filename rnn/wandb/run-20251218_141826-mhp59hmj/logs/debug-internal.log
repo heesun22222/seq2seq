@@ -1,0 +1,12 @@
+{"time":"2025-12-18T14:18:26.378768709+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-18T14:18:26.697294386+09:00","level":"INFO","msg":"stream: created new stream","id":"mhp59hmj"}
+{"time":"2025-12-18T14:18:26.697399814+09:00","level":"INFO","msg":"handler: started","stream_id":"mhp59hmj"}
+{"time":"2025-12-18T14:18:26.697568696+09:00","level":"INFO","msg":"stream: started","id":"mhp59hmj"}
+{"time":"2025-12-18T14:18:26.697661201+09:00","level":"INFO","msg":"writer: started","stream_id":"mhp59hmj"}
+{"time":"2025-12-18T14:18:26.697667863+09:00","level":"INFO","msg":"sender: started","stream_id":"mhp59hmj"}
+{"time":"2025-12-18T14:22:14.367281163+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-18T14:22:14.679040622+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-18T14:22:14.689307592+09:00","level":"INFO","msg":"stream: closing","id":"mhp59hmj"}
+{"time":"2025-12-18T14:22:14.689339816+09:00","level":"INFO","msg":"handler: closed","stream_id":"mhp59hmj"}
+{"time":"2025-12-18T14:22:14.689459177+09:00","level":"INFO","msg":"sender: closed","stream_id":"mhp59hmj"}
+{"time":"2025-12-18T14:22:14.689476313+09:00","level":"INFO","msg":"stream: closed","id":"mhp59hmj"}

@@ -1,0 +1,27 @@
+2025-12-19 18:10:31,345 INFO    MainThread:2294928 [wandb_setup.py:_flush():80] Current SDK version is 0.23.1
+2025-12-19 18:10:31,345 INFO    MainThread:2294928 [wandb_setup.py:_flush():80] Configure stats pid to 2294928
+2025-12-19 18:10:31,346 INFO    MainThread:2294928 [wandb_setup.py:_flush():80] Loading settings from /home/heesun/.config/wandb/settings
+2025-12-19 18:10:31,346 INFO    MainThread:2294928 [wandb_setup.py:_flush():80] Loading settings from /home/heesun/rnn/wandb/settings
+2025-12-19 18:10:31,346 INFO    MainThread:2294928 [wandb_setup.py:_flush():80] Loading settings from environment variables
+2025-12-19 18:10:31,346 INFO    MainThread:2294928 [wandb_init.py:setup_run_log_directory():714] Logging user logs to /home/heesun/rnn/wandb/run-20251219_181031-egme4c7b/logs/debug.log
+2025-12-19 18:10:31,346 INFO    MainThread:2294928 [wandb_init.py:setup_run_log_directory():715] Logging internal logs to /home/heesun/rnn/wandb/run-20251219_181031-egme4c7b/logs/debug-internal.log
+2025-12-19 18:10:31,346 INFO    MainThread:2294928 [wandb_init.py:init():841] calling init triggers
+2025-12-19 18:10:31,346 INFO    MainThread:2294928 [wandb_init.py:init():846] wandb.init called with sweep_config: {}
+config: {'lr': 0.001, 'batch_size': 256, 'emb_dim': 512, 'hid_dim': 512, 'dropout': 0.1, 'val_loss': 2.926803946495056, 'num_epochs': 100, '_wandb': {}}
+2025-12-19 18:10:31,346 INFO    MainThread:2294928 [wandb_init.py:init():889] starting backend
+2025-12-19 18:10:31,559 INFO    MainThread:2294928 [wandb_init.py:init():892] sending inform_init request
+2025-12-19 18:10:31,567 INFO    MainThread:2294928 [wandb_init.py:init():900] backend started and connected
+2025-12-19 18:10:31,582 INFO    MainThread:2294928 [wandb_init.py:init():970] updated telemetry
+2025-12-19 18:10:31,583 INFO    MainThread:2294928 [wandb_init.py:init():994] communicating run to backend with 90.0 second timeout
+2025-12-19 18:10:32,346 INFO    MainThread:2294928 [wandb_init.py:init():1041] starting run threads in backend
+2025-12-19 18:10:32,392 INFO    MainThread:2294928 [wandb_run.py:_console_start():2521] atexit reg
+2025-12-19 18:10:32,392 INFO    MainThread:2294928 [wandb_run.py:_redirect():2369] redirect: wrap_raw
+2025-12-19 18:10:32,392 INFO    MainThread:2294928 [wandb_run.py:_redirect():2438] Wrapping output streams.
+2025-12-19 18:10:32,392 INFO    MainThread:2294928 [wandb_run.py:_redirect():2461] Redirects installed.
+2025-12-19 18:10:32,394 INFO    MainThread:2294928 [wandb_init.py:init():1081] run started, returning control to user process
+2025-12-19 18:10:32,394 INFO    MainThread:2294928 [wandb_watch.py:_watch():68] Watching
+2025-12-19 18:25:36,711 INFO    MainThread:2294928 [wandb_run.py:_finish():2287] finishing run sarah200221-korea/seq2seq-rnn-multi30k-en2de_final/egme4c7b
+2025-12-19 18:25:36,712 INFO    MainThread:2294928 [wandb_run.py:_atexit_cleanup():2486] got exitcode: 0
+2025-12-19 18:25:36,712 INFO    MainThread:2294928 [wandb_run.py:_restore():2468] restore
+2025-12-19 18:25:36,712 INFO    MainThread:2294928 [wandb_run.py:_restore():2474] restore done
+2025-12-19 18:25:38,739 INFO    MainThread:2294928 [wandb_run.py:_footer_sync_info():3862] logging synced files

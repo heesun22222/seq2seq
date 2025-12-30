@@ -1,0 +1,30 @@
+Epoch 1/15 - Training: 100%|███████████████████████████| 57/57 [00:09<00:00,  6.27it/s, loss=3.9969]
+Epoch 1/15 | Train Loss: 4.7663 | Val Loss: 3.9732
+Epoch 2/15 - Training: 100%|███████████████████████████| 57/57 [00:09<00:00,  6.21it/s, loss=3.4962]
+Epoch 2/15 | Train Loss: 3.7340 | Val Loss: 3.5484
+Epoch 3/15 - Training: 100%|███████████████████████████| 57/57 [00:09<00:00,  6.30it/s, loss=3.2156]
+Epoch 3/15 | Train Loss: 3.3928 | Val Loss: 3.3393
+Epoch 4/15 - Training: 100%|███████████████████████████| 57/57 [00:09<00:00,  6.24it/s, loss=3.0333]
+Epoch 4/15 | Train Loss: 3.1670 | Val Loss: 3.2204
+Epoch 5/15 - Training: 100%|███████████████████████████| 57/57 [00:09<00:00,  6.28it/s, loss=2.8825]
+Epoch 5/15 | Train Loss: 3.0034 | Val Loss: 3.1446
+Epoch 6/15 - Training: 100%|███████████████████████████| 57/57 [00:09<00:00,  6.25it/s, loss=2.7505]
+Epoch 6/15 | Train Loss: 2.8755 | Val Loss: 3.0960
+Epoch 7/15 - Training: 100%|███████████████████████████| 57/57 [00:09<00:00,  6.25it/s, loss=2.6414]
+Epoch 7/15 | Train Loss: 2.7564 | Val Loss: 3.0314
+Epoch 8/15 - Training: 100%|███████████████████████████| 57/57 [00:09<00:00,  6.29it/s, loss=2.5458]
+Epoch 8/15 | Train Loss: 2.6460 | Val Loss: 3.0096
+Epoch 9/15 - Training: 100%|███████████████████████████| 57/57 [00:09<00:00,  6.22it/s, loss=2.4609]
+Epoch 9/15 | Train Loss: 2.5600 | Val Loss: 2.9841
+Epoch 10/15 - Training: 100%|██████████████████████████| 57/57 [00:09<00:00,  6.29it/s, loss=2.3672]
+Epoch 10/15 | Train Loss: 2.4760 | Val Loss: 2.9784
+Epoch 11/15 - Training: 100%|██████████████████████████| 57/57 [00:09<00:00,  6.24it/s, loss=2.2834]
+Epoch 11/15 | Train Loss: 2.3921 | Val Loss: 2.9573
+Epoch 12/15 - Training: 100%|██████████████████████████| 57/57 [00:09<00:00,  6.25it/s, loss=2.2114]
+Epoch 12/15 | Train Loss: 2.3254 | Val Loss: 2.9581
+Epoch 13/15 - Training: 100%|██████████████████████████| 57/57 [00:09<00:00,  6.29it/s, loss=2.1392]
+Epoch 13/15 | Train Loss: 2.2594 | Val Loss: 2.9662
+Epoch 14/15 - Training: 100%|██████████████████████████| 57/57 [00:09<00:00,  6.25it/s, loss=2.0782]
+Epoch 14/15 | Train Loss: 2.1917 | Val Loss: 2.9537
+Epoch 15/15 - Training: 100%|██████████████████████████| 57/57 [00:09<00:00,  6.25it/s, loss=2.0020]
+Epoch 15/15 | Train Loss: 2.1234 | Val Loss: 2.9439

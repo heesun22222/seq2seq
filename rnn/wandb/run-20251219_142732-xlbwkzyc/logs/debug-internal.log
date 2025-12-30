@@ -1,0 +1,8 @@
+{"time":"2025-12-19T14:27:33.151141266+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-19T14:27:33.482109313+09:00","level":"INFO","msg":"stream: created new stream","id":"xlbwkzyc"}
+{"time":"2025-12-19T14:27:33.482294993+09:00","level":"INFO","msg":"handler: started","stream_id":"xlbwkzyc"}
+{"time":"2025-12-19T14:27:33.482413461+09:00","level":"INFO","msg":"stream: started","id":"xlbwkzyc"}
+{"time":"2025-12-19T14:27:33.482522376+09:00","level":"INFO","msg":"writer: started","stream_id":"xlbwkzyc"}
+{"time":"2025-12-19T14:27:33.482522358+09:00","level":"INFO","msg":"sender: started","stream_id":"xlbwkzyc"}
+{"time":"2025-12-19T14:38:04.522163184+09:00","level":"ERROR","msg":"HTTP error","status":404,"method":"POST","url":"https://api.wandb.ai/files/sarah200221-korea/seq2seq-rnn-multi30k-en2de-grid4/xlbwkzyc/file_stream"}
+{"time":"2025-12-19T14:38:04.522198057+09:00","level":"ERROR+4","msg":"filestream: fatal error: filestream: failed to upload: 404 Not Found path=files/sarah200221-korea/seq2seq-rnn-multi30k-en2de-grid4/xlbwkzyc/file_stream: {\"error\":\"run seq2seq-rnn-multi30k-en2de-grid4/xlbwkzyc not found while streaming file\"}"}

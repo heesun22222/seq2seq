@@ -1,0 +1,12 @@
+{"time":"2025-12-18T16:00:38.99349714+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-18T16:00:39.400340576+09:00","level":"INFO","msg":"stream: created new stream","id":"boao4gb1"}
+{"time":"2025-12-18T16:00:39.400392249+09:00","level":"INFO","msg":"handler: started","stream_id":"boao4gb1"}
+{"time":"2025-12-18T16:00:39.400495056+09:00","level":"INFO","msg":"stream: started","id":"boao4gb1"}
+{"time":"2025-12-18T16:00:39.400506014+09:00","level":"INFO","msg":"writer: started","stream_id":"boao4gb1"}
+{"time":"2025-12-18T16:00:39.400522187+09:00","level":"INFO","msg":"sender: started","stream_id":"boao4gb1"}
+{"time":"2025-12-18T16:05:03.132428245+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-18T16:05:03.697427739+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-18T16:05:03.700598987+09:00","level":"INFO","msg":"stream: closing","id":"boao4gb1"}
+{"time":"2025-12-18T16:05:03.70060733+09:00","level":"INFO","msg":"handler: closed","stream_id":"boao4gb1"}
+{"time":"2025-12-18T16:05:03.700651557+09:00","level":"INFO","msg":"sender: closed","stream_id":"boao4gb1"}
+{"time":"2025-12-18T16:05:03.700657282+09:00","level":"INFO","msg":"stream: closed","id":"boao4gb1"}

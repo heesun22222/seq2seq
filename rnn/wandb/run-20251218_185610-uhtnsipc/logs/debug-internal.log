@@ -1,0 +1,12 @@
+{"time":"2025-12-18T18:56:10.840150619+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-18T18:56:11.243843915+09:00","level":"INFO","msg":"stream: created new stream","id":"uhtnsipc"}
+{"time":"2025-12-18T18:56:11.243890204+09:00","level":"INFO","msg":"handler: started","stream_id":"uhtnsipc"}
+{"time":"2025-12-18T18:56:11.243958253+09:00","level":"INFO","msg":"stream: started","id":"uhtnsipc"}
+{"time":"2025-12-18T18:56:11.243967151+09:00","level":"INFO","msg":"writer: started","stream_id":"uhtnsipc"}
+{"time":"2025-12-18T18:56:11.243975357+09:00","level":"INFO","msg":"sender: started","stream_id":"uhtnsipc"}
+{"time":"2025-12-18T18:59:55.275030874+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-18T18:59:55.777766774+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-18T18:59:55.781283294+09:00","level":"INFO","msg":"stream: closing","id":"uhtnsipc"}
+{"time":"2025-12-18T18:59:55.781293917+09:00","level":"INFO","msg":"handler: closed","stream_id":"uhtnsipc"}
+{"time":"2025-12-18T18:59:55.781337223+09:00","level":"INFO","msg":"sender: closed","stream_id":"uhtnsipc"}
+{"time":"2025-12-18T18:59:55.781343314+09:00","level":"INFO","msg":"stream: closed","id":"uhtnsipc"}

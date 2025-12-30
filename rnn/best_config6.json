@@ -1,0 +1,8 @@
+{
+    "lr": 0.0005,
+    "batch_size": 64,
+    "emb_dim": 256,
+    "hid_dim": 256,
+    "dropout": 0.1,
+    "val_loss": 2.91434845328331
+}

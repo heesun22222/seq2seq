@@ -1,0 +1,8 @@
+{"time":"2025-12-19T15:57:52.27597516+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-19T15:57:52.602736946+09:00","level":"INFO","msg":"stream: created new stream","id":"eb2r5e9z"}
+{"time":"2025-12-19T15:57:52.602892906+09:00","level":"INFO","msg":"handler: started","stream_id":"eb2r5e9z"}
+{"time":"2025-12-19T15:57:52.603090536+09:00","level":"INFO","msg":"stream: started","id":"eb2r5e9z"}
+{"time":"2025-12-19T15:57:52.603115721+09:00","level":"INFO","msg":"writer: started","stream_id":"eb2r5e9z"}
+{"time":"2025-12-19T15:57:52.60323551+09:00","level":"INFO","msg":"sender: started","stream_id":"eb2r5e9z"}
+{"time":"2025-12-19T15:58:23.758808506+09:00","level":"ERROR","msg":"HTTP error","status":404,"method":"POST","url":"https://api.wandb.ai/files/sarah200221-korea/seq2seq-rnn-multi30k-en2de_final/eb2r5e9z/file_stream"}
+{"time":"2025-12-19T15:58:23.758899273+09:00","level":"ERROR+4","msg":"filestream: fatal error: filestream: failed to upload: 404 Not Found path=files/sarah200221-korea/seq2seq-rnn-multi30k-en2de_final/eb2r5e9z/file_stream: {\"error\":\"run seq2seq-rnn-multi30k-en2de_final/eb2r5e9z not found while streaming file\"}"}

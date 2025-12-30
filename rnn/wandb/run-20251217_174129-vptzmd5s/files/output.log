@@ -1,0 +1,50 @@
+Epoch 1/20 - Training: 100%|█████████████████████| 454/454 [00:10<00:00, 44.57it/s, loss=3.3221]
+Epoch 1/20 | Train Loss: 4.1859 | Val Loss: 3.5422
+ New best model saved (val_loss = 3.5422)
+Epoch 2/20 - Training: 100%|█| 454/454 [00:10<00:00, 44.92it
+Epoch 2/20 | Train Loss: 3.4156 | Val Loss: 3.2616
+ New best model saved (val_loss = 3.2616)
+Epoch 3/20 - Training: 100%|█| 454/454 [00:09<00:00, 45.66it
+Epoch 3/20 | Train Loss: 3.1550 | Val Loss: 3.1339
+ New best model saved (val_loss = 3.1339)
+Epoch 4/20 - Training: 100%|█| 454
+Epoch 4/20 | Train Loss: 2.9817 | Val Loss: 3.0616
+ New best model saved (val_loss = 3.0616)
+Epoch 5/20 - Training: 100%|█| 454
+Epoch 5/20 | Train Loss: 2.8508 | Val Loss: 3.0145
+ New best model saved (val_loss = 3.0145)
+Epoch 6/20 - Training: 100%|█| 454
+Epoch 6/20 | Train Loss: 2.7447 | Val Loss: 2.9891
+ New best model saved (val_loss = 2.9891)
+Epoch 7/20 - Training: 100%|█| 454
+Epoch 7/20 | Train Loss: 2.6525 | Val Loss: 2.9875
+ New best model saved (val_loss = 2.9875)
+Epoch 8/20 - Training: 100%|█| 454
+Epoch 8/20 | Train Loss: 2.5763 | Val Loss: 2.9825
+ New best model saved (val_loss = 2.9825)
+Epoch 9/20 - Training: 100%|█| 454
+Epoch 9/20 | Train Loss: 2.5103 | Val Loss: 3.0081
+Epoch 10/20 - Training: 100%|█| 45
+Epoch 10/20 | Train Loss: 2.4518 | Val Loss: 2.9998
+Epoch 11/20 - Training: 100%|█| 45
+Epoch 11/20 | Train Loss: 2.3993 | Val Loss: 2.9918
+Epoch 12/20 - Training: 100%|█| 45
+Epoch 12/20 | Train Loss: 2.3552 | Val Loss: 2.9770
+ New best model saved (val_loss = 2.9770)
+Epoch 13/20 - Training: 100%|█| 45
+Epoch 13/20 | Train Loss: 2.3097 | Val Loss: 3.0034
+Epoch 14/20 - Training: 100%|█| 45
+Epoch 14/20 | Train Loss: 2.2704 | Val Loss: 3.0160
+Epoch 15/20 - Training:  43%|▍| 19
+Traceback (most recent call last):
+  File "/home/heesun/rnn/main.py", line 140, in <module>
+    train_seq2seq(
+  File "/home/heesun/rnn/Rnn_train.py", line 154, in train_seq2seq
+    logits = model(encoder_inputs, decoder_inputs) # teacher forcing 기반 forward
+  File "/home/heesun/anaconda3/envs/heesun/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/heesun/anaconda3/envs/heesun/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1582, in _call_impl
+    result = forward_call(*args, **kwargs)
+  File "/home/heesun/rnn/models/seq2seq.py", line 15, in forward
+    outputs = torch.zeros(batch_size, tgt_len, vocab_size).to(self.device) # 디코더의 모든 time step을 저장할 텐서
+KeyboardInterrupt

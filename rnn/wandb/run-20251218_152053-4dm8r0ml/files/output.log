@@ -1,0 +1,21 @@
+Epoch 1/15 - Training:   0%|                                                | 0/454 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "/home/heesun/rnn/gridsearch.py", line 189, in <module>
+    val_loss = run_experiment(
+  File "/home/heesun/rnn/gridsearch.py", line 165, in run_experiment
+    best_val_loss = train_seq2seq(
+  File "/home/heesun/rnn/Rnn_train.py", line 91, in train_seq2seq
+    for src_batch, tgt_batch in train_bar:
+  File "/home/heesun/anaconda3/envs/heesun/lib/python3.10/site-packages/tqdm/std.py", line 1181, in __iter__
+    for obj in iterable:
+  File "/home/heesun/anaconda3/envs/heesun/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 631, in __next__
+    data = self._next_data()
+  File "/home/heesun/anaconda3/envs/heesun/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 675, in _next_data
+    data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+  File "/home/heesun/anaconda3/envs/heesun/lib/python3.10/site-packages/torch/utils/data/_utils/fetch.py", line 54, in fetch
+    return self.collate_fn(data)
+  File "/home/heesun/rnn/utils/dataloader.py", line 21, in collate_fn
+    src_sentences = pad_sequence([torch.tensor(src) for src, _ in batch_samples], #src 리스트 텐서로 변환
+  File "/home/heesun/rnn/utils/dataloader.py", line 21, in <listcomp>
+    src_sentences = pad_sequence([torch.tensor(src) for src, _ in batch_samples], #src 리스트 텐서로 변환
+NameError: name 'torch' is not defined

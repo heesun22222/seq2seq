@@ -1,0 +1,12 @@
+{"time":"2025-12-18T20:33:38.740368156+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-18T20:33:39.152901105+09:00","level":"INFO","msg":"stream: created new stream","id":"plk4aodb"}
+{"time":"2025-12-18T20:33:39.153039812+09:00","level":"INFO","msg":"handler: started","stream_id":"plk4aodb"}
+{"time":"2025-12-18T20:33:39.153212633+09:00","level":"INFO","msg":"stream: started","id":"plk4aodb"}
+{"time":"2025-12-18T20:33:39.153309108+09:00","level":"INFO","msg":"writer: started","stream_id":"plk4aodb"}
+{"time":"2025-12-18T20:33:39.15332821+09:00","level":"INFO","msg":"sender: started","stream_id":"plk4aodb"}
+{"time":"2025-12-18T20:35:48.184084737+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-18T20:35:48.777415207+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-18T20:35:48.789638747+09:00","level":"INFO","msg":"stream: closing","id":"plk4aodb"}
+{"time":"2025-12-18T20:35:48.789665529+09:00","level":"INFO","msg":"handler: closed","stream_id":"plk4aodb"}
+{"time":"2025-12-18T20:35:48.789769714+09:00","level":"INFO","msg":"sender: closed","stream_id":"plk4aodb"}
+{"time":"2025-12-18T20:35:48.789806638+09:00","level":"INFO","msg":"stream: closed","id":"plk4aodb"}

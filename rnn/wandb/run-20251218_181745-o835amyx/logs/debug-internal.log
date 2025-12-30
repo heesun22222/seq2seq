@@ -1,0 +1,12 @@
+{"time":"2025-12-18T18:17:45.045781684+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-18T18:17:45.454939512+09:00","level":"INFO","msg":"stream: created new stream","id":"o835amyx"}
+{"time":"2025-12-18T18:17:45.455007926+09:00","level":"INFO","msg":"stream: started","id":"o835amyx"}
+{"time":"2025-12-18T18:17:45.455017318+09:00","level":"INFO","msg":"handler: started","stream_id":"o835amyx"}
+{"time":"2025-12-18T18:17:45.45502001+09:00","level":"INFO","msg":"writer: started","stream_id":"o835amyx"}
+{"time":"2025-12-18T18:17:45.455029466+09:00","level":"INFO","msg":"sender: started","stream_id":"o835amyx"}
+{"time":"2025-12-18T18:27:00.831664132+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-18T18:27:01.298293572+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-18T18:27:01.302566842+09:00","level":"INFO","msg":"stream: closing","id":"o835amyx"}
+{"time":"2025-12-18T18:27:01.302577131+09:00","level":"INFO","msg":"handler: closed","stream_id":"o835amyx"}
+{"time":"2025-12-18T18:27:01.302619447+09:00","level":"INFO","msg":"sender: closed","stream_id":"o835amyx"}
+{"time":"2025-12-18T18:27:01.302635181+09:00","level":"INFO","msg":"stream: closed","id":"o835amyx"}

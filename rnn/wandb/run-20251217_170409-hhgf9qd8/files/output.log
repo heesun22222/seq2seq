@@ -1,0 +1,110 @@
+Epoch 1/50 - Training: 100%|██████████████████████████| 454/454 [00:09<00:00, 45.85it/s, loss=3.3976]
+Epoch 1/50 | Train Loss: 4.1440 | Val Loss: 3.5403
+ New best model saved (val_loss = 3.5403)
+Epoch 2/50 - Training: 100%|██████████████████████████| 454/454 [00:09<00:00, 45.88it/s, loss=3.0347]
+Epoch 2/50 | Train Loss: 3.4006 | Val Loss: 3.2666
+ New best model saved (val_loss = 3.2666)
+Epoch 3/50 - Training: 100%|██████████████████████████| 454/454 [00:09<00:00, 46.18it/s, loss=2.8545]
+Epoch 3/50 | Train Loss: 3.1484 | Val Loss: 3.1403
+ New best model saved (val_loss = 3.1403)
+Epoch 4/50 - Training: 100%|██████████████████████████| 454/454 [00:09<00:00, 45.69it/s, loss=2.7360]
+Epoch 4/50 | Train Loss: 2.9870 | Val Loss: 3.0710
+ New best model saved (val_loss = 3.0710)
+Epoch 5/50 - Training: 100%|██████████████████████████| 454/454 [00:09<00:00, 46.17it/s, loss=2.6277]
+Epoch 5/50 | Train Loss: 2.8617 | Val Loss: 3.0233
+ New best model saved (val_loss = 3.0233)
+Epoch 6/50 - Training: 100%|██████████████████████████| 454/454 [00:09<00:00, 46.08it/s, loss=2.5440]
+Epoch 6/50 | Train Loss: 2.7600 | Val Loss: 3.0000
+ New best model saved (val_loss = 3.0000)
+Epoch 7/50 - Training: 100%|██████████████████████████| 454/454 [00:09<00:00, 46.29it/s, loss=2.4623]
+Epoch 7/50 | Train Loss: 2.6733 | Val Loss: 2.9847
+ New best model saved (val_loss = 2.9847)
+Epoch 8/50 - Training: 100%|██████████████████████████| 454/454 [00:09<00:00, 46.05it/s, loss=2.4166]
+Epoch 8/50 | Train Loss: 2.5964 | Val Loss: 2.9789
+ New best model saved (val_loss = 2.9789)
+Epoch 9/50 - Training: 100%|██████████████████████████| 454/454 [00:09<00:00, 46.35it/s, loss=2.3668]
+Epoch 9/50 | Train Loss: 2.5311 | Val Loss: 2.9748
+ New best model saved (val_loss = 2.9748)
+Epoch 10/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 45.93it/s, loss=2.3027]
+Epoch 10/50 | Train Loss: 2.4718 | Val Loss: 2.9790
+Epoch 11/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 45.51it/s, loss=2.2630]
+Epoch 11/50 | Train Loss: 2.4182 | Val Loss: 2.9774
+Epoch 12/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 46.19it/s, loss=2.2332]
+Epoch 12/50 | Train Loss: 2.3719 | Val Loss: 2.9737
+ New best model saved (val_loss = 2.9737)
+Epoch 13/50 - Training: 100%|█████████████████████████| 454/454 [00:10<00:00, 44.92it/s, loss=2.1701]
+Epoch 13/50 | Train Loss: 2.3268 | Val Loss: 2.9827
+Epoch 14/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 46.08it/s, loss=2.1617]
+Epoch 14/50 | Train Loss: 2.2873 | Val Loss: 2.9946
+Epoch 15/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 45.79it/s, loss=2.0989]
+Epoch 15/50 | Train Loss: 2.2510 | Val Loss: 2.9988
+Epoch 16/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 46.37it/s, loss=2.0691]
+Epoch 16/50 | Train Loss: 2.2184 | Val Loss: 3.0176
+Epoch 17/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 46.46it/s, loss=2.0268]
+Epoch 17/50 | Train Loss: 2.1862 | Val Loss: 3.0335
+Epoch 18/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 46.09it/s, loss=2.0182]
+Epoch 18/50 | Train Loss: 2.1564 | Val Loss: 3.0503
+Epoch 19/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 45.95it/s, loss=2.0135]
+Epoch 19/50 | Train Loss: 2.1309 | Val Loss: 3.0522
+Epoch 20/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 45.88it/s, loss=1.9821]
+Epoch 20/50 | Train Loss: 2.1026 | Val Loss: 3.0656
+Epoch 21/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 46.16it/s, loss=1.9367]
+Epoch 21/50 | Train Loss: 2.0767 | Val Loss: 3.0796
+Epoch 22/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 45.79it/s, loss=1.9254]
+Epoch 22/50 | Train Loss: 2.0544 | Val Loss: 3.0907
+Epoch 23/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 45.55it/s, loss=1.9320]
+Epoch 23/50 | Train Loss: 2.0311 | Val Loss: 3.0946
+Epoch 24/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 46.19it/s, loss=1.9244]
+Epoch 24/50 | Train Loss: 2.0091 | Val Loss: 3.0902
+Epoch 25/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 45.74it/s, loss=1.8765]
+Epoch 25/50 | Train Loss: 1.9928 | Val Loss: 3.1190
+Epoch 26/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 46.22it/s, loss=1.8697]
+Epoch 26/50 | Train Loss: 1.9747 | Val Loss: 3.1396
+Epoch 27/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 46.00it/s, loss=1.8709]
+Epoch 27/50 | Train Loss: 1.9572 | Val Loss: 3.1375
+Epoch 28/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 45.75it/s, loss=1.8398]
+Epoch 28/50 | Train Loss: 1.9414 | Val Loss: 3.1497
+Epoch 29/50 - Training: 100%|█████████████████████████| 454/454 [00:10<00:00, 45.27it/s, loss=1.8697]
+Epoch 29/50 | Train Loss: 1.9240 | Val Loss: 3.1592
+Epoch 30/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 45.51it/s, loss=1.8112]
+Epoch 30/50 | Train Loss: 1.9084 | Val Loss: 3.1718
+Epoch 31/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 45.71it/s, loss=1.8290]
+Epoch 31/50 | Train Loss: 1.8975 | Val Loss: 3.1769
+Epoch 32/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 45.98it/s, loss=1.8145]
+Epoch 32/50 | Train Loss: 1.8800 | Val Loss: 3.1862
+Epoch 33/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 46.39it/s, loss=1.7814]
+Epoch 33/50 | Train Loss: 1.8684 | Val Loss: 3.1943
+Epoch 34/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 45.42it/s, loss=1.7651]
+Epoch 34/50 | Train Loss: 1.8531 | Val Loss: 3.2076
+Epoch 35/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 45.83it/s, loss=1.7485]
+Epoch 35/50 | Train Loss: 1.8411 | Val Loss: 3.2109
+Epoch 36/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 45.99it/s, loss=1.7685]
+Epoch 36/50 | Train Loss: 1.8280 | Val Loss: 3.2177
+Epoch 37/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 46.33it/s, loss=1.7171]
+Epoch 37/50 | Train Loss: 1.8183 | Val Loss: 3.2295
+Epoch 38/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 46.55it/s, loss=1.6855]
+Epoch 38/50 | Train Loss: 1.8034 | Val Loss: 3.2385
+Epoch 39/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 45.82it/s, loss=1.7034]
+Epoch 39/50 | Train Loss: 1.7952 | Val Loss: 3.2436
+Epoch 40/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 46.04it/s, loss=1.7107]
+Epoch 40/50 | Train Loss: 1.7841 | Val Loss: 3.2568
+Epoch 41/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 45.42it/s, loss=1.6706]
+Epoch 41/50 | Train Loss: 1.7733 | Val Loss: 3.2697
+Epoch 42/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 46.24it/s, loss=1.6910]
+Epoch 42/50 | Train Loss: 1.7664 | Val Loss: 3.2699
+Epoch 43/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 45.93it/s, loss=1.7076]
+Epoch 43/50 | Train Loss: 1.7570 | Val Loss: 3.2832
+Epoch 44/50 - Training: 100%|█████████████████████████| 454/454 [00:10<00:00, 44.39it/s, loss=1.6985]
+Epoch 44/50 | Train Loss: 1.7464 | Val Loss: 3.2900
+Epoch 45/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 45.48it/s, loss=1.6985]
+Epoch 45/50 | Train Loss: 1.7382 | Val Loss: 3.3022
+Epoch 46/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 46.14it/s, loss=1.6629]
+Epoch 46/50 | Train Loss: 1.7293 | Val Loss: 3.3117
+Epoch 47/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 46.64it/s, loss=1.6213]
+Epoch 47/50 | Train Loss: 1.7222 | Val Loss: 3.3071
+Epoch 48/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 45.88it/s, loss=1.6383]
+Epoch 48/50 | Train Loss: 1.7110 | Val Loss: 3.3233
+Epoch 49/50 - Training: 100%|█████████████████████████| 454/454 [00:09<00:00, 46.22it/s, loss=1.6338]
+Epoch 49/50 | Train Loss: 1.7057 | Val Loss: 3.3394
+Epoch 50/50 - Training: 100%|█████████████████████████| 454/454 [00:10<00:00, 45.39it/s, loss=1.6710]
+Epoch 50/50 | Train Loss: 1.6982 | Val Loss: 3.3363

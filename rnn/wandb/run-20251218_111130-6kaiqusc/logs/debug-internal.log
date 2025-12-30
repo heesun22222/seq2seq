@@ -1,0 +1,12 @@
+{"time":"2025-12-18T11:11:30.695553285+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-18T11:11:31.108888302+09:00","level":"INFO","msg":"stream: created new stream","id":"6kaiqusc"}
+{"time":"2025-12-18T11:11:31.109000454+09:00","level":"INFO","msg":"handler: started","stream_id":"6kaiqusc"}
+{"time":"2025-12-18T11:11:31.1092196+09:00","level":"INFO","msg":"stream: started","id":"6kaiqusc"}
+{"time":"2025-12-18T11:11:31.10931804+09:00","level":"INFO","msg":"writer: started","stream_id":"6kaiqusc"}
+{"time":"2025-12-18T11:11:31.109347706+09:00","level":"INFO","msg":"sender: started","stream_id":"6kaiqusc"}
+{"time":"2025-12-18T11:15:15.117958955+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-18T11:15:15.655118061+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-18T11:15:15.6674032+09:00","level":"INFO","msg":"stream: closing","id":"6kaiqusc"}
+{"time":"2025-12-18T11:15:15.667429012+09:00","level":"INFO","msg":"handler: closed","stream_id":"6kaiqusc"}
+{"time":"2025-12-18T11:15:15.667521035+09:00","level":"INFO","msg":"sender: closed","stream_id":"6kaiqusc"}
+{"time":"2025-12-18T11:15:15.667557422+09:00","level":"INFO","msg":"stream: closed","id":"6kaiqusc"}

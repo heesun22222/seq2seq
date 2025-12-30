@@ -1,0 +1,13 @@
+Epoch 1/20 - Training:  70%|███████████▏    | 318/454 [00:09<00:04, 32.12it/s, loss=3.7849]
+Traceback (most recent call last):
+  File "/home/heesun/rnn/main.py", line 140, in <module>
+    train_seq2seq(
+  File "/home/heesun/rnn/Rnn_train.py", line 154, in train_seq2seq
+    logits = model(encoder_inputs, decoder_inputs) # teacher forcing 기반 forward
+  File "/home/heesun/anaconda3/envs/heesun/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/heesun/anaconda3/envs/heesun/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1582, in _call_impl
+    result = forward_call(*args, **kwargs)
+  File "/home/heesun/rnn/models/seq2seq.py", line 15, in forward
+    outputs = torch.zeros(batch_size, tgt_len, vocab_size).to(self.device) # 디코더의 모든 time step을 저장할 텐서
+KeyboardInterrupt

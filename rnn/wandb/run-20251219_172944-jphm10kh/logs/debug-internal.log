@@ -1,0 +1,12 @@
+{"time":"2025-12-19T17:29:44.457203261+09:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-19T17:29:44.778292221+09:00","level":"INFO","msg":"stream: created new stream","id":"jphm10kh"}
+{"time":"2025-12-19T17:29:44.778406409+09:00","level":"INFO","msg":"handler: started","stream_id":"jphm10kh"}
+{"time":"2025-12-19T17:29:44.778516621+09:00","level":"INFO","msg":"stream: started","id":"jphm10kh"}
+{"time":"2025-12-19T17:29:44.778547037+09:00","level":"INFO","msg":"writer: started","stream_id":"jphm10kh"}
+{"time":"2025-12-19T17:29:44.778614825+09:00","level":"INFO","msg":"sender: started","stream_id":"jphm10kh"}
+{"time":"2025-12-19T17:32:00.4732909+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-19T17:32:00.847783909+09:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-19T17:32:00.862010885+09:00","level":"INFO","msg":"stream: closing","id":"jphm10kh"}
+{"time":"2025-12-19T17:32:00.86204164+09:00","level":"INFO","msg":"handler: closed","stream_id":"jphm10kh"}
+{"time":"2025-12-19T17:32:00.862136511+09:00","level":"INFO","msg":"sender: closed","stream_id":"jphm10kh"}
+{"time":"2025-12-19T17:32:00.862178034+09:00","level":"INFO","msg":"stream: closed","id":"jphm10kh"}
